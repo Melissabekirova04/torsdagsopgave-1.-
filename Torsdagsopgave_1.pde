@@ -1,0 +1,10 @@
+String TeacherName="Tess Løvgreen";
+int daysOfYear=365;
+String city="København";
+boolean days = true;
+float minutes= 60*24;
+float date = 22.12;
+String greating=("Hej, jeg heddder "+TeacherName);
+boolean isTeacherName=false;
+float age=2.2 + 33;
+char s='S';
